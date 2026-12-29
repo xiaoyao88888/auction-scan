@@ -1,0 +1,245 @@
+{
+ "date": "2026-12-29",
+ "stocks": [
+  {
+   "code": "000029",
+   "name": "深深房A",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:量化席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "000564",
+   "name": "供销大集",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:拉萨系/散户席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "000903",
+   "name": "ST云动",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:拉萨系/散户席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "000980",
+   "name": "众泰汽车",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:拉萨系/散户席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "002104",
+   "name": "恒宝股份",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:拉萨系/散户席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "002269",
+   "name": "美邦服饰",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:拉萨系/散户席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "002405",
+   "name": "四维图新",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:量化席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "002681",
+   "name": "奋达科技",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:量化席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "300044",
+   "name": "*ST赛为",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:拉萨系/散户席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "300663",
+   "name": "ST科蓝",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:拉萨系/散户席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "600187",
+   "name": "*ST国中",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:拉萨系/散户席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "600363",
+   "name": "ST联光",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:拉萨系/散户席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "600491",
+   "name": "ST龙元",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:拉萨系/散户席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "600537",
+   "name": "*ST亿晶",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:拉萨系/散户席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "600665",
+   "name": "天地源",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:量化席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "600721",
+   "name": "百花医药",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:拉萨系/散户席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "603109",
+   "name": "神驰机电",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:拉萨系/散户席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "603232",
+   "name": "格尔软件",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:拉萨系/散户席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "603398",
+   "name": "ST沐邦",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:拉萨系/散户席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "603778",
+   "name": "ST国晟",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:拉萨系/散户席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "605208",
+   "name": "永茂泰",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:量化席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "688060",
+   "name": "云涌科技",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:量化席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "688066",
+   "name": "*ST航图",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:拉萨系/散户席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  },
+  {
+   "code": "688244",
+   "name": "永信至诚",
+   "grade": "R",
+   "refPrice": null,
+   "prevClose": null,
+   "signals": "龙虎榜无溢价风险:量化席位主导",
+   "note": "次日易高开低走,持有者逢高兑现,未持有者不接力",
+   "watchBuy": false
+  }
+ ]
+}
